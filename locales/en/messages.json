@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Loading…",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "like": "Like",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "clear": "Clear",
+    "filter": "Filter",
+    "sort": "Sort",
+    "more": "More",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "reset": "Reset",
+    "viewAll": "View all",
+    "readMore": "Read more",
+    "all": "All",
+    "excellent": "Excellent",
+    "veryGood": "Very good",
+    "good": "Good",
+    "average": "Average",
+    "sortBy": "Sort by",
+    "newest": "Newest",
+    "highestScore": "Highest rated",
+    "mostLiked": "Most liked",
+    "mostHelpful": "Most helpful",
+    "loadMore": "Load more",
+    "reviews": "Reviews",
+    "category": "Category",
+    "platform": "Platform",
+    "timeRange": "Time range",
+    "language": "Language",
+    "yes": "Yes",
+    "no": "No",
+    "retry": "Retry",
+    "reload": "Reload",
+    "searching": "Searching...",
+    "loadFailed": "Failed to load",
+    "player": "Player",
+    "gridView": "Grid view",
+    "listView": "List view",
+    "backToHome": "Back to home",
+    "backToTop": "Back to top",
+    "none": "None",
+    "rank": "Rank",
+    "user": "User",
+    "level": "Level",
+    "experience": "XP",
+    "games": "Games",
+    "registered": "Joined",
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "pageOf": "Page {current} of {total}",
+      "showing": "Showing {start}–{end} of {total}",
+      "perPage": "Per page:",
+      "first": "First",
+      "last": "Last",
+      "jumpTo": "Go to:",
+      "pageNumber": "Page",
+      "go": "Go"
+    },
+    "rating": {
+      "superFun": "Super fun",
+      "fun": "Fun",
+      "average": "Average",
+      "notFun": "Not fun",
+      "none": "No reviews"
+    },
+    "ratingShort": {
+      "superFun": "Super",
+      "fun": "Fun",
+      "average": "Avg",
+      "notFun": "Meh",
+      "none": "N/A"
+    },
+    "options": "Options",
+    "close": "Close",
+    "playtime": {
+      "minutesOnly": "{minutes} min",
+      "hoursOnly": "{hours} hr",
+      "hoursAndMinutes": "{hours} hr {minutes} min"
+    },
+    "toast": {
+      "networkErrorTitle": "Network connection failed",
+      "networkErrorMessage": "Check your connection and try again",
+      "permissionErrorTitle": "Insufficient permissions",
+      "permissionErrorDefaultMessage": "You do not have permission to perform this action",
+      "validationErrorTitle": "Validation failed",
+      "operationSuccess": "{operation} succeeded",
+      "operationError": "{operation} failed"
+    },
+    "evaluates": "reviews",
+    "views": "views",
+    "favorites": "follows",
+    "unknownDeveloper": "Unknown developer",
+    "errors": {
+      "tooFrequent": "Too frequent, please try again later.",
+      "timeout": "Request timed out, please try again later.",
+      "network": "Network error, please try again later."
+    },
+    "draftRestored": "Restored your last unpublished draft"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Play Games - MainGamers MGs",
+      "listDescription": "Play mini games directly in your browser on MGs."
+    },
+    "nav": {
+      "breadcrumb": "Play Games",
+      "backToList": "All mini games"
+    },
+    "list": {
+      "empty": "No games available yet. Check back soon.",
+      "playNow": "Play now",
+      "playCount": "{count} plays",
+      "modeSingle": "Single player",
+      "modeMultiplayer": "Multiplayer",
+      "modeBoth": "Solo or online"
+    },
+    "detail": {
+      "commentsTitle": "Comments & feedback",
+      "commentsHint": "Share tips, reviews, or suggestions. Max 300 characters per comment.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Write your comment…",
+      "submitComment": "Post comment",
+      "loginToComment": "Sign in to leave a comment",
+      "noComments": "No comments yet. Be the first!",
+      "reply": "Reply",
+      "submitReply": "Post reply",
+      "replyPlaceholder": "Write a reply…"
+    },
+    "multiplayer": {
+      "online": "Online",
+      "exitOnline": "Leave online session",
+      "roomId": "Room ID"
+    },
+    "lobby": {
+      "title": "Online match",
+      "subtitle": "{current} / {max} players joined",
+      "defaultPlayerName": "Player",
+      "createRoom": "Create room",
+      "createHint": "Create a room and invite friends (up to {max} players).",
+      "joinRoom": "Join room",
+      "orJoin": "or",
+      "roomIdPlaceholder": "Enter room ID",
+      "copyLink": "Copy link",
+      "copyRoomId": "Copy room ID",
+      "linkCopied": "Copied",
+      "roomIdCopied": "Copied",
+      "shareKeepAliveHint": "Switching apps to share is fine — waiting rooms stay open about 10 minutes.",
+      "reconnecting": "Connection lost, reconnecting…",
+      "connecting": "Room created, joining…",
+      "playerOffline": "away",
+      "emptySlot": "Waiting…",
+      "you": "you",
+      "startGame": "Start game",
+      "hostCanStart": "All players ready. You can start.",
+      "waitHostStart": "Waiting for host to start…",
+      "needMorePlayers": "Waiting for players ({current} / {max})",
+      "leaveRoom": "Leave room",
+      "errors": {
+        "createFailed": "Failed to create room",
+        "joinFailed": "Failed to join room",
+        "roomNotFound": "Room not found",
+        "roomFull": "Room is full",
+        "copyFailed": "Failed to copy"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Play fullscreen",
+      "exitFullscreen": "Exit fullscreen",
+      "fullscreenLabel": "Game fullscreen"
+    },
+    "errors": {
+      "loadFailed": "Failed to load games",
+      "gameNotFound": "Game not found",
+      "commentFailed": "Failed to post comment"
+    },
+    "hud": {
+      "score": "Score",
+      "best": "Best",
+      "length": "Length",
+      "time": "Time",
+      "mines": "Mines",
+      "lines": "Cleared"
+    },
+    "player": {
+      "you": "You",
+      "toMove": "To move"
+    },
+    "result": {
+      "win": "You win!",
+      "lose": "You lose"
+    },
+    "undo": {
+      "label": "Undo",
+      "title": "Take back your last move",
+      "unavailable": "You can undo after your move, before your opponent plays",
+      "revealBlocked": "This move revealed a hidden piece and can't be undone",
+      "selfNotice": "You took back a move",
+      "opponentNotice": "Your opponent took back a move",
+      "rejected": "Your opponent already moved, so the undo didn't go through"
+    },
+    "firstMove": {
+      "label": "First move",
+      "random": "Random",
+      "self": "Me first",
+      "opponent": "Opponent first",
+      "hint": {
+        "random": "Who moves first is decided at random when the game starts",
+        "self": "You move first ({side})",
+        "opponent": "Your opponent moves first ({side})",
+        "swapped": "Swapped from the last game"
+      }
+    },
+    "leaderboard": {
+      "title": "Leaderboard",
+      "metricScore": "Best score",
+      "metricTime": "Fastest clear",
+      "metricPlays": "Plays",
+      "empty": "No scores yet.",
+      "loading": "Loading leaderboard…",
+      "loadFailed": "Couldn't load the leaderboard.",
+      "you": "You",
+      "notListed": "Your score is saved, but you aren't on the public board.",
+      "noRecord": "Finish a game and it will show up here.",
+      "guestHint": "Sign in to save your score.",
+      "myRank": "My rank",
+      "timeValue": "{seconds}s",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Exit game",
+      "exitConfirmTitle": "Exit game?",
+      "exitConfirmMessage": "This match is still in progress. Leaving will quit the room, and your opponent cannot continue it.",
+      "info": "How to play",
+      "record": "Record",
+      "collapseRail": "Hide",
+      "expandRail": "Show rankings"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "Three Men's Morris Online - MainGamers MGs",
+      "description": "3×3 three-in-a-row for two players online. Place three pieces, then move one to any empty square; first to make three in a row wins."
+    },
+    "subtitle": "Classic board · Three Men's Morris",
+    "heading": "3×3 squares, three pieces each — place, then move to any empty square",
+    "yourSide": "You play {side}",
+    "hostRematchHint": "Only the host can start a rematch",
+    "boardAriaLabel": "Three Men's Morris board",
+    "winner": "{side} wins",
+    "winnerNoMoves": "{side} wins (opponent has no move)",
+    "gameOver": "Game over",
+    "playAgain": "Play again",
+    "surrender": "Resign",
+    "surrenderConfirmTitle": "Confirm resign",
+    "surrenderConfirmMessage": "Your opponent will win if you resign. Are you sure?",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "Your turn",
+      "theirTurn": "{side}",
+      "placing": "Placing",
+      "moving": "Moving"
+    },
+    "side": {
+      "black": "Black",
+      "white": "White"
+    },
+    "sections": {
+      "rules": "Rules",
+      "gameRecord": "Game record"
+    },
+    "rules": {
+      "base": [
+        "Play on a 3×3 grid of squares. Pieces sit in the cells. Black moves first. Players alternate placing, at most three each.",
+        "After all six pieces are on the board, select one of your pieces and put it on any empty square (adjacency is not required).",
+        "The first to line up three pieces horizontally, vertically, or diagonally wins."
+      ]
+    },
+    "log": {
+      "empty": "No moves yet",
+      "place": "{side} places at {coord}",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "Opponent left — match ended",
+      "connectionLost": "Connection lost — match ended",
+      "reconnecting": "Connection lost, reconnecting…"
+    },
+    "inHand": "{count} in hand",
+    "selectHint": "Select one of your stones, then an adjacent empty point"
+  }
+}

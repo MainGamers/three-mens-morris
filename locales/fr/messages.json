@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Chargement…",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "like": "J'aime",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "search": "Rechercher",
+    "clear": "Effacer",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "more": "Plus",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Envoyer",
+    "reset": "Réinitialiser",
+    "viewAll": "Tout voir",
+    "readMore": "Lire plus",
+    "all": "Tous",
+    "excellent": "Excellent",
+    "veryGood": "Très bien",
+    "good": "Bien",
+    "average": "Moyen",
+    "sortBy": "Trier par",
+    "newest": "Plus récents",
+    "highestScore": "Mieux notés",
+    "mostLiked": "Les plus aimés",
+    "mostHelpful": "Les plus utiles",
+    "loadMore": "Charger plus",
+    "reviews": "Avis",
+    "category": "Catégorie",
+    "platform": "Plateforme",
+    "timeRange": "Période",
+    "language": "Langue",
+    "yes": "Oui",
+    "no": "Non",
+    "retry": "Réessayer",
+    "reload": "Recharger",
+    "searching": "Recherche...",
+    "loadFailed": "Échec du chargement",
+    "player": "Joueur",
+    "gridView": "Vue grille",
+    "listView": "Vue liste",
+    "backToHome": "Retour à l'accueil",
+    "backToTop": "Retour en haut",
+    "none": "Aucun",
+    "rank": "Rang",
+    "user": "Utilisateur",
+    "level": "Niveau",
+    "experience": "XP",
+    "games": "Jeux",
+    "registered": "Inscrit",
+    "pagination": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "pageOf": "Page {current} sur {total}",
+      "showing": "Affichage de {start}–{end} sur {total}",
+      "perPage": "Par page :",
+      "first": "Première",
+      "last": "Dernière",
+      "jumpTo": "Aller à :",
+      "pageNumber": "Page",
+      "go": "OK"
+    },
+    "rating": {
+      "superFun": "Super fun",
+      "fun": "Fun",
+      "average": "Moyen",
+      "notFun": "Pas fun",
+      "none": "Aucun avis"
+    },
+    "ratingShort": {
+      "superFun": "Super",
+      "fun": "Fun",
+      "average": "Moy.",
+      "notFun": "Bof",
+      "none": "N/A"
+    },
+    "options": "Options",
+    "close": "Fermer",
+    "playtime": {
+      "minutesOnly": "{minutes} min",
+      "hoursOnly": "{hours} h",
+      "hoursAndMinutes": "{hours} h {minutes} min"
+    },
+    "toast": {
+      "networkErrorTitle": "Échec de la connexion réseau",
+      "networkErrorMessage": "Vérifiez votre connexion et réessayez",
+      "permissionErrorTitle": "Permissions insuffisantes",
+      "permissionErrorDefaultMessage": "Vous n'avez pas la permission d'effectuer cette action",
+      "validationErrorTitle": "Échec de la validation",
+      "operationSuccess": "{operation} réussi",
+      "operationError": "{operation} a échoué"
+    },
+    "evaluates": "avis",
+    "views": "vues",
+    "favorites": "suivis",
+    "unknownDeveloper": "Développeur inconnu",
+    "errors": {
+      "tooFrequent": "Trop fréquent, veuillez réessayer plus tard.",
+      "timeout": "Délai dépassé, veuillez réessayer plus tard.",
+      "network": "Erreur réseau, veuillez réessayer plus tard."
+    },
+    "draftRestored": "Dernier brouillon non publié restauré"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Jouer - MainGamers MGs",
+      "listDescription": "Jouez à des mini-jeux directement dans votre navigateur sur MGs."
+    },
+    "nav": {
+      "breadcrumb": "Jouer",
+      "backToList": "Tous les mini-jeux"
+    },
+    "list": {
+      "empty": "Aucun jeu disponible pour le moment. Revenez bientôt.",
+      "playNow": "Jouer",
+      "playCount": "{count} parties",
+      "modeSingle": "Solo",
+      "modeMultiplayer": "Multijoueur",
+      "modeBoth": "Solo ou en ligne"
+    },
+    "detail": {
+      "commentsTitle": "Commentaires et retours",
+      "commentsHint": "Partagez astuces, avis ou suggestions. 300 caractères max par commentaire.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Écrivez votre commentaire…",
+      "submitComment": "Publier le commentaire",
+      "loginToComment": "Connectez-vous pour laisser un commentaire",
+      "noComments": "Pas encore de commentaires. Soyez le premier !",
+      "reply": "Répondre",
+      "submitReply": "Publier la réponse",
+      "replyPlaceholder": "Écrivez une réponse…"
+    },
+    "multiplayer": {
+      "online": "En ligne",
+      "exitOnline": "Quitter la session en ligne",
+      "roomId": "ID de salle"
+    },
+    "lobby": {
+      "title": "Partie en ligne",
+      "subtitle": "{current} / {max} joueurs ont rejoint",
+      "defaultPlayerName": "Joueur",
+      "createRoom": "Créer une salle",
+      "createHint": "Créez une salle et invitez des amis (jusqu'à {max} joueurs).",
+      "joinRoom": "Rejoindre une salle",
+      "orJoin": "ou",
+      "roomIdPlaceholder": "Saisir l'ID de salle",
+      "copyLink": "Copier le lien",
+      "copyRoomId": "Copier l'ID de salle",
+      "linkCopied": "Copié",
+      "roomIdCopied": "Copié",
+      "shareKeepAliveHint": "Changer d'appli pour partager est possible — les salles d'attente restent ouvertes environ 10 minutes.",
+      "reconnecting": "Connexion perdue, reconnexion…",
+      "connecting": "Salle créée, connexion…",
+      "playerOffline": "absent",
+      "emptySlot": "En attente…",
+      "you": "vous",
+      "startGame": "Lancer la partie",
+      "hostCanStart": "Tous les joueurs sont prêts. Vous pouvez lancer.",
+      "waitHostStart": "En attente que l'hôte lance…",
+      "needMorePlayers": "En attente de joueurs ({current} / {max})",
+      "leaveRoom": "Quitter la salle",
+      "errors": {
+        "createFailed": "Échec de création de la salle",
+        "joinFailed": "Échec pour rejoindre la salle",
+        "roomNotFound": "Salle introuvable",
+        "roomFull": "La salle est pleine",
+        "copyFailed": "Échec de la copie"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Jouer en plein écran",
+      "exitFullscreen": "Quitter le plein écran",
+      "fullscreenLabel": "Plein écran du jeu"
+    },
+    "errors": {
+      "loadFailed": "Échec du chargement des jeux",
+      "gameNotFound": "Jeu introuvable",
+      "commentFailed": "Échec de publication du commentaire"
+    },
+    "hud": {
+      "score": "Score",
+      "best": "Record",
+      "length": "Longueur",
+      "time": "Temps",
+      "mines": "Mines",
+      "lines": "Effacées"
+    },
+    "player": {
+      "you": "Vous",
+      "toMove": "Au trait"
+    },
+    "result": {
+      "win": "Victoire !",
+      "lose": "Défaite"
+    },
+    "undo": {
+      "label": "Annuler",
+      "title": "Reprendre votre dernier coup",
+      "unavailable": "Vous pouvez annuler après votre coup, avant que l'adversaire ne joue",
+      "revealBlocked": "Ce coup a révélé une pièce cachée et ne peut pas être annulé",
+      "selfNotice": "Vous avez repris un coup",
+      "opponentNotice": "Votre adversaire a repris un coup",
+      "rejected": "Votre adversaire a déjà joué, l'annulation n'a pas été prise en compte"
+    },
+    "firstMove": {
+      "label": "Premier coup",
+      "random": "Aléatoire",
+      "self": "Moi d'abord",
+      "opponent": "Adversaire d'abord",
+      "hint": {
+        "random": "Le premier joueur est tiré au sort au début de la partie",
+        "self": "Vous jouez en premier ({side})",
+        "opponent": "Votre adversaire joue en premier ({side})",
+        "swapped": "Ordre inversé par rapport à la partie précédente"
+      }
+    },
+    "leaderboard": {
+      "title": "Classement",
+      "metricScore": "Meilleur score",
+      "metricTime": "Plus rapide",
+      "metricPlays": "Parties",
+      "empty": "Aucun résultat pour le moment.",
+      "loading": "Chargement du classement…",
+      "loadFailed": "Impossible de charger le classement.",
+      "you": "Vous",
+      "notListed": "Votre résultat est enregistré, mais il n'apparaît pas au classement public.",
+      "noRecord": "Terminez une partie pour apparaître ici.",
+      "guestHint": "Connectez-vous pour enregistrer vos résultats.",
+      "myRank": "Mon rang",
+      "timeValue": "{seconds} s",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Quitter la partie",
+      "exitConfirmTitle": "Quitter la partie ?",
+      "exitConfirmMessage": "La partie est en cours. En quittant, vous quittez la salle et votre adversaire ne pourra pas continuer.",
+      "info": "Règles",
+      "record": "Coups",
+      "collapseRail": "Replier",
+      "expandRail": "Ouvrir le classement"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "Three Men's Morris en ligne - MainGamers MGs",
+      "description": "Grille 3×3 en ligne pour deux joueurs. Placez trois pions, puis posez-en un sur n'importe quelle case vide ; le premier alignement de trois gagne."
+    },
+    "subtitle": "Jeu de plateau · Three Men's Morris",
+    "heading": "Cases 3×3, trois pions chacun — placez, puis déplacez vers n'importe quelle case vide",
+    "yourSide": "Vous jouez {side}",
+    "hostRematchHint": "Seul l'hôte peut relancer une partie",
+    "boardAriaLabel": "Plateau de Three Men's Morris",
+    "winner": "{side} gagne",
+    "winnerNoMoves": "{side} gagne (l'adversaire n'a plus de coup)",
+    "gameOver": "Partie terminée",
+    "playAgain": "Rejouer",
+    "surrender": "Abandonner",
+    "surrenderConfirmTitle": "Confirmer l'abandon",
+    "surrenderConfirmMessage": "L'adversaire gagnera si vous abandonnez. Continuer ?",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "Votre tour",
+      "theirTurn": "{side}",
+      "placing": "Placement",
+      "moving": "Déplacement"
+    },
+    "side": {
+      "black": "Noirs",
+      "white": "Blancs"
+    },
+    "sections": {
+      "rules": "Règles",
+      "gameRecord": "Feuille de partie"
+    },
+    "rules": {
+      "base": [
+        "Grille 3×3 : les pions se posent dans les cases. Les noirs commencent. Placement à tour de rôle, trois pions maximum chacun.",
+        "Une fois les six pions posés, sélectionnez un de vos pions et posez-le sur n'importe quelle case vide (pas besoin d'être adjacent).",
+        "Le premier à aligner trois pions en ligne, colonne ou diagonale gagne."
+      ]
+    },
+    "log": {
+      "empty": "Aucun coup pour l'instant",
+      "place": "{side} pose en {coord}",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "L'adversaire a quitté — partie terminée",
+      "connectionLost": "Connexion perdue — partie terminée",
+      "reconnecting": "Connexion perdue, reconnexion…"
+    },
+    "inHand": "{count} en main",
+    "selectHint": "Choisissez une de vos pierres, puis un point voisin libre"
+  }
+}

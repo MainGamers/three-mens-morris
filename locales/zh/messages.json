@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "主流玩家MGs",
+    "loading": "加载中…",
+    "error": "错误",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "确认",
+    "like": "赞",
+    "save": "保存",
+    "edit": "编辑",
+    "delete": "删除",
+    "search": "搜索",
+    "clear": "清除",
+    "filter": "筛选",
+    "sort": "排序",
+    "more": "更多",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "submit": "提交",
+    "reset": "重置",
+    "viewAll": "查看全部",
+    "readMore": "阅读更多",
+    "all": "全部",
+    "excellent": "优秀",
+    "veryGood": "很好",
+    "good": "良好",
+    "average": "一般",
+    "sortBy": "排序方式",
+    "newest": "最新",
+    "highestScore": "最高评分",
+    "mostLiked": "最多点赞",
+    "mostHelpful": "最有帮助",
+    "loadMore": "加载更多",
+    "reviews": "评价",
+    "category": "分类",
+    "platform": "平台",
+    "timeRange": "时间范围",
+    "language": "语言",
+    "yes": "是",
+    "no": "否",
+    "retry": "重试",
+    "reload": "重新加载",
+    "searching": "搜索中...",
+    "loadFailed": "加载失败",
+    "player": "玩家",
+    "gridView": "网格视图",
+    "listView": "列表视图",
+    "backToHome": "返回首页",
+    "backToTop": "回到顶部",
+    "none": "无",
+    "rank": "排名",
+    "user": "用户",
+    "level": "等级",
+    "experience": "经验",
+    "games": "游戏",
+    "registered": "注册时间",
+    "pagination": {
+      "previous": "上一页",
+      "next": "下一页",
+      "pageOf": "第 {current} 页，共 {total} 页",
+      "showing": "显示第 {start} - {end} 条，共 {total} 条记录",
+      "perPage": "每页显示：",
+      "first": "首页",
+      "last": "末页",
+      "jumpTo": "跳转到：",
+      "pageNumber": "页码",
+      "go": "跳转"
+    },
+    "rating": {
+      "superFun": "超好玩",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "不好玩",
+      "none": "暂无评价"
+    },
+    "ratingShort": {
+      "superFun": "超棒",
+      "fun": "好玩",
+      "average": "一般",
+      "notFun": "一般",
+      "none": "无"
+    },
+    "options": "选项",
+    "close": "关闭",
+    "playtime": {
+      "minutesOnly": "{minutes}分钟",
+      "hoursOnly": "{hours}小时",
+      "hoursAndMinutes": "{hours}小时{minutes}分钟"
+    },
+    "toast": {
+      "networkErrorTitle": "网络连接失败",
+      "networkErrorMessage": "请检查您的网络连接并重试",
+      "permissionErrorTitle": "权限不足",
+      "permissionErrorDefaultMessage": "您没有执行此操作的权限",
+      "validationErrorTitle": "输入验证失败",
+      "operationSuccess": "{operation}成功",
+      "operationError": "{operation}失败"
+    },
+    "evaluates": "评价",
+    "views": "浏览",
+    "favorites": "关注",
+    "unknownDeveloper": "未知开发商",
+    "errors": {
+      "tooFrequent": "操作太频繁了，请稍后重试",
+      "timeout": "请求超时，请稍后重试",
+      "network": "网络异常，请稍后重试"
+    },
+    "draftRestored": "已恢复上次未发布的内容"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "玩游戏 - 主流玩家 MGs",
+      "listDescription": "在 MGs 站内直接游玩浏览器小游戏。"
+    },
+    "nav": {
+      "breadcrumb": "玩游戏",
+      "backToList": "全部小游戏"
+    },
+    "list": {
+      "empty": "暂无可用游戏，敬请期待。",
+      "playNow": "开始游玩",
+      "playCount": "{count} 次",
+      "modeSingle": "单机",
+      "modeMultiplayer": "联机",
+      "modeBoth": "单机/联机"
+    },
+    "detail": {
+      "commentsTitle": "留言与反馈",
+      "commentsHint": "欢迎分享心得、评价或改进建议。每条留言最多 100 字。",
+      "commentCounter": "{current} / {max} 字",
+      "commentPlaceholder": "写下你的留言…",
+      "submitComment": "发表留言",
+      "loginToComment": "登录后即可留言",
+      "noComments": "还没有留言，来抢沙发吧。",
+      "reply": "回复",
+      "submitReply": "发表回复",
+      "replyPlaceholder": "写下回复…"
+    },
+    "multiplayer": {
+      "online": "联机中",
+      "exitOnline": "退出联机",
+      "roomId": "房间号"
+    },
+    "lobby": {
+      "title": "联机对战",
+      "subtitle": "已加入 {current} / {max} 人",
+      "defaultPlayerName": "玩家",
+      "createRoom": "创建房间",
+      "createHint": "创建房间并邀请好友，最多 {max} 人。",
+      "joinRoom": "加入房间",
+      "orJoin": "或",
+      "roomIdPlaceholder": "输入房间号",
+      "copyLink": "复制链接",
+      "copyRoomId": "复制房间号",
+      "linkCopied": "已复制",
+      "roomIdCopied": "已复制",
+      "shareKeepAliveHint": "分享时切到其他 App 也没关系，等待中的房间约保留 10 分钟。",
+      "reconnecting": "连接中断，正在重连…",
+      "connecting": "房间已创建，正在进入…",
+      "playerOffline": "暂时离开",
+      "emptySlot": "等待加入…",
+      "you": "你",
+      "startGame": "开始游戏",
+      "hostCanStart": "人数已够，可以开始游戏。",
+      "waitHostStart": "等待房主开始游戏…",
+      "needMorePlayers": "等待玩家加入（{current} / {max}）",
+      "leaveRoom": "离开房间",
+      "errors": {
+        "createFailed": "创建房间失败",
+        "joinFailed": "加入房间失败",
+        "roomNotFound": "房间不存在",
+        "roomFull": "房间已满",
+        "copyFailed": "复制失败"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "全屏游玩",
+      "exitFullscreen": "退出全屏",
+      "fullscreenLabel": "游戏全屏"
+    },
+    "errors": {
+      "loadFailed": "加载游戏列表失败",
+      "gameNotFound": "游戏不存在",
+      "commentFailed": "发表留言失败"
+    },
+    "hud": {
+      "score": "得分",
+      "best": "最佳",
+      "length": "长度",
+      "time": "用时",
+      "mines": "雷数",
+      "lines": "消除"
+    },
+    "player": {
+      "you": "你",
+      "toMove": "行棋中"
+    },
+    "result": {
+      "win": "你赢了！",
+      "lose": "你输了"
+    },
+    "undo": {
+      "label": "悔棋",
+      "title": "撤回你刚走的一步",
+      "unavailable": "落子后、对方行棋前可以悔棋",
+      "revealBlocked": "这一步翻开了暗子，不能悔棋",
+      "selfNotice": "你悔了一步棋",
+      "opponentNotice": "对方悔了一步棋",
+      "rejected": "对方已落子，悔棋未生效"
+    },
+    "firstMove": {
+      "label": "先手",
+      "random": "随机",
+      "self": "我先手",
+      "opponent": "对方先手",
+      "hint": {
+        "random": "开局时随机决定谁先手",
+        "self": "你先手（{side}）",
+        "opponent": "对方先手（{side}）",
+        "swapped": "已与上局交换先后手"
+      }
+    },
+    "leaderboard": {
+      "title": "排行榜",
+      "metricScore": "最高分",
+      "metricTime": "最快通关",
+      "metricPlays": "游玩次数",
+      "empty": "还没有人上榜。",
+      "loading": "正在加载排行榜…",
+      "loadFailed": "排行榜加载失败。",
+      "you": "你",
+      "notListed": "你的成绩已保存，但没有加入公开排行。",
+      "noRecord": "完成一局后会出现在这里。",
+      "guestHint": "登录后才会记录成绩。",
+      "myRank": "我的排名",
+      "timeValue": "{seconds} 秒",
+      "playValue": "{count} 局",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "退出游戏",
+      "exitConfirmTitle": "退出游戏？",
+      "exitConfirmMessage": "对局还在进行。退出后会离开房间，对手将不能继续这局。",
+      "info": "玩法",
+      "record": "棋谱",
+      "collapseRail": "收起",
+      "expandRail": "展开排行榜"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "三子棋联机对战 - 主流玩家MGs",
+      "description": "3×3 方格三子棋联机双人对战。每人三子，先布子，布完后可移到任意空格，先成三连者获胜。"
+    },
+    "subtitle": "经典棋类 · 三子棋",
+    "heading": "3×3 方格，每人三子，布完后可移到任意空格，先成三连者胜",
+    "yourSide": "你执{side}",
+    "hostRematchHint": "仅房主可开始新一局",
+    "boardAriaLabel": "三子棋棋盘",
+    "winner": "{side}获胜",
+    "winnerNoMoves": "{side}获胜（对方无棋可走）",
+    "gameOver": "对局结束",
+    "playAgain": "再来一局",
+    "surrender": "认输",
+    "surrenderConfirmTitle": "确认认输",
+    "surrenderConfirmMessage": "认输后对手将获胜，确定要认输吗？",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "你的回合",
+      "theirTurn": "{side}",
+      "placing": "布子",
+      "moving": "走子"
+    },
+    "side": {
+      "black": "黑方",
+      "white": "白方"
+    },
+    "sections": {
+      "rules": "游戏规则",
+      "gameRecord": "对局记录"
+    },
+    "rules": {
+      "base": [
+        "3×3 方格棋盘，棋子放入格子里。黑方先行，双方轮流布子，每人最多 3 枚。",
+        "六子布完后进入走子：点选己子，再点任意空格放下（不必相邻）。",
+        "横、竖、斜先将三子连成一线者获胜。"
+      ]
+    },
+    "log": {
+      "empty": "暂无落子记录",
+      "place": "{side} 布子于 {coord}",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "对手已离开，对局已结束",
+      "connectionLost": "联机连接已断开，对局已结束",
+      "reconnecting": "连接中断，正在重连…"
+    },
+    "inHand": "手中余 {count} 子",
+    "selectHint": "先点选一枚己方棋子，再点相邻空位"
+  }
+}

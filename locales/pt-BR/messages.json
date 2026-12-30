@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Carregando…",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "like": "Curtir",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "search": "Buscar",
+    "clear": "Limpar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "more": "Mais",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "reset": "Redefinir",
+    "viewAll": "Ver tudo",
+    "readMore": "Ler mais",
+    "all": "Tudo",
+    "excellent": "Excelente",
+    "veryGood": "Muito bom",
+    "good": "Bom",
+    "average": "Regular",
+    "sortBy": "Ordenar por",
+    "newest": "Mais recentes",
+    "highestScore": "Melhor avaliados",
+    "mostLiked": "Mais curtidos",
+    "mostHelpful": "Mais úteis",
+    "loadMore": "Carregar mais",
+    "reviews": "Avaliações",
+    "category": "Categoria",
+    "platform": "Plataforma",
+    "timeRange": "Período",
+    "language": "Idioma",
+    "yes": "Sim",
+    "no": "Não",
+    "retry": "Tentar de novo",
+    "reload": "Recarregar",
+    "searching": "Buscando...",
+    "loadFailed": "Falha ao carregar",
+    "player": "Jogador",
+    "gridView": "Visualização em grade",
+    "listView": "Visualização em lista",
+    "backToHome": "Voltar ao início",
+    "backToTop": "Voltar ao topo",
+    "none": "Nenhum",
+    "rank": "Posição",
+    "user": "Usuário",
+    "level": "Nível",
+    "experience": "EXP",
+    "games": "Jogos",
+    "registered": "Entrou em",
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Próximo",
+      "pageOf": "Página {current} de {total}",
+      "showing": "Mostrando {start}–{end} de {total}",
+      "perPage": "Por página:",
+      "first": "Primeira",
+      "last": "Última",
+      "jumpTo": "Ir para:",
+      "pageNumber": "Página",
+      "go": "Ir"
+    },
+    "rating": {
+      "superFun": "Super divertido",
+      "fun": "Divertido",
+      "average": "Regular",
+      "notFun": "Pouco divertido",
+      "none": "Sem avaliações"
+    },
+    "ratingShort": {
+      "superFun": "Top",
+      "fun": "Legal",
+      "average": "Média",
+      "notFun": "Ruim",
+      "none": "N/D"
+    },
+    "options": "Opções",
+    "close": "Fechar",
+    "playtime": {
+      "minutesOnly": "{minutes} min",
+      "hoursOnly": "{hours} h",
+      "hoursAndMinutes": "{hours} h {minutes} min"
+    },
+    "toast": {
+      "networkErrorTitle": "Falha na conexão de rede",
+      "networkErrorMessage": "Verifique sua conexão e tente de novo",
+      "permissionErrorTitle": "Permissões insuficientes",
+      "permissionErrorDefaultMessage": "Você não tem permissão para realizar esta ação",
+      "validationErrorTitle": "Falha na validação",
+      "operationSuccess": "{operation} concluído com sucesso",
+      "operationError": "{operation} falhou"
+    },
+    "evaluates": "avaliações",
+    "views": "visitas",
+    "favorites": "seguidos",
+    "unknownDeveloper": "Desenvolvedor desconhecido",
+    "errors": {
+      "tooFrequent": "Muito frequente, tente novamente mais tarde.",
+      "timeout": "Tempo esgotado, tente novamente mais tarde.",
+      "network": "Erro de rede, tente novamente mais tarde."
+    },
+    "draftRestored": "Rascunho não publicado restaurado"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Jogar - MainGamers MGs",
+      "listDescription": "Jogue minijogos direto no navegador no MGs."
+    },
+    "nav": {
+      "breadcrumb": "Jogar",
+      "backToList": "Todos os minijogos"
+    },
+    "list": {
+      "empty": "Ainda não há jogos disponíveis. Volte em breve.",
+      "playNow": "Jogar agora",
+      "playCount": "{count} partidas",
+      "modeSingle": "Um jogador",
+      "modeMultiplayer": "Multijogador",
+      "modeBoth": "Solo ou online"
+    },
+    "detail": {
+      "commentsTitle": "Comentários e feedback",
+      "commentsHint": "Compartilhe dicas, avaliações ou sugestões. Máximo de 300 caracteres por comentário.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Escreva seu comentário…",
+      "submitComment": "Publicar comentário",
+      "loginToComment": "Entre para deixar um comentário",
+      "noComments": "Ainda não há comentários. Seja o primeiro!",
+      "reply": "Responder",
+      "submitReply": "Publicar resposta",
+      "replyPlaceholder": "Escreva uma resposta…"
+    },
+    "multiplayer": {
+      "online": "Online",
+      "exitOnline": "Sair da sessão online",
+      "roomId": "ID da sala"
+    },
+    "lobby": {
+      "title": "Partida online",
+      "subtitle": "{current} / {max} jogadores na sala",
+      "defaultPlayerName": "Jogador",
+      "createRoom": "Criar sala",
+      "createHint": "Crie uma sala e convide amigos (até {max} jogadores).",
+      "joinRoom": "Entrar na sala",
+      "orJoin": "ou",
+      "roomIdPlaceholder": "Informe o ID da sala",
+      "copyLink": "Copiar link",
+      "copyRoomId": "Copiar ID da sala",
+      "linkCopied": "Copiado",
+      "roomIdCopied": "Copiado",
+      "shareKeepAliveHint": "Trocar de app para compartilhar é ok — as salas de espera ficam abertas por cerca de 10 minutos.",
+      "reconnecting": "Conexão perdida, reconectando…",
+      "connecting": "Sala criada, entrando…",
+      "playerOffline": "ausente",
+      "emptySlot": "Aguardando…",
+      "you": "você",
+      "startGame": "Começar jogo",
+      "hostCanStart": "Todos prontos. Você pode começar.",
+      "waitHostStart": "Aguardando o anfitrião começar…",
+      "needMorePlayers": "Aguardando jogadores ({current} / {max})",
+      "leaveRoom": "Sair da sala",
+      "errors": {
+        "createFailed": "Falha ao criar a sala",
+        "joinFailed": "Falha ao entrar na sala",
+        "roomNotFound": "Sala não encontrada",
+        "roomFull": "A sala está cheia",
+        "copyFailed": "Falha ao copiar"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Jogar em tela cheia",
+      "exitFullscreen": "Sair da tela cheia",
+      "fullscreenLabel": "Jogo em tela cheia"
+    },
+    "errors": {
+      "loadFailed": "Falha ao carregar os jogos",
+      "gameNotFound": "Jogo não encontrado",
+      "commentFailed": "Falha ao publicar o comentário"
+    },
+    "hud": {
+      "score": "Pontos",
+      "best": "Recorde",
+      "length": "Tamanho",
+      "time": "Tempo",
+      "mines": "Minas",
+      "lines": "Limpas"
+    },
+    "player": {
+      "you": "Você",
+      "toMove": "Na vez"
+    },
+    "result": {
+      "win": "Você venceu!",
+      "lose": "Você perdeu"
+    },
+    "undo": {
+      "label": "Desfazer",
+      "title": "Desfazer sua última jogada",
+      "unavailable": "Você pode desfazer depois da sua jogada, antes de o adversário jogar",
+      "revealBlocked": "Esta jogada revelou uma peça oculta e não pode ser desfeita",
+      "selfNotice": "Você desfez uma jogada",
+      "opponentNotice": "O adversário desfez uma jogada",
+      "rejected": "O adversário já jogou, então a jogada não foi desfeita"
+    },
+    "firstMove": {
+      "label": "Primeira jogada",
+      "random": "Aleatório",
+      "self": "Eu primeiro",
+      "opponent": "Adversário primeiro",
+      "hint": {
+        "random": "Quem começa é sorteado no início da partida",
+        "self": "Você começa ({side})",
+        "opponent": "O adversário começa ({side})",
+        "swapped": "Ordem invertida em relação à partida anterior"
+      }
+    },
+    "leaderboard": {
+      "title": "Ranking",
+      "metricScore": "Melhor pontuação",
+      "metricTime": "Mais rápido",
+      "metricPlays": "Partidas",
+      "empty": "Ninguém no ranking ainda.",
+      "loading": "Carregando o ranking…",
+      "loadFailed": "Não foi possível carregar o ranking.",
+      "you": "Você",
+      "notListed": "Seu resultado foi salvo, mas não entra no ranking público.",
+      "noRecord": "Termine uma partida para aparecer aqui.",
+      "guestHint": "Entre para salvar seus resultados.",
+      "myRank": "Minha posição",
+      "timeValue": "{seconds} s",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Sair do jogo",
+      "exitConfirmTitle": "Sair do jogo?",
+      "exitConfirmMessage": "A partida ainda está em andamento. Ao sair, você deixa a sala e o adversário não poderá continuar.",
+      "info": "Como jogar",
+      "record": "Partida",
+      "collapseRail": "Recolher",
+      "expandRail": "Abrir o ranking"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "Three Men's Morris online - MainGamers MGs",
+      "description": "Grade 3×3 online para dois. Coloque três peças e depois mova uma para qualquer casa vazia; quem alinhar três primeiro vence."
+    },
+    "subtitle": "Tabuleiro clássico · Three Men's Morris",
+    "heading": "Casas 3×3, três peças cada — coloque e depois mova para qualquer casa vazia",
+    "yourSide": "Você joga de {side}",
+    "hostRematchHint": "Só o anfitrião pode começar outra partida",
+    "boardAriaLabel": "Tabuleiro de Three Men's Morris",
+    "winner": "{side} vence",
+    "winnerNoMoves": "{side} vence (o oponente não tem jogada)",
+    "gameOver": "Fim da partida",
+    "playAgain": "Jogar de novo",
+    "surrender": "Desistir",
+    "surrenderConfirmTitle": "Confirmar desistência",
+    "surrenderConfirmMessage": "Se desistir, o oponente vence. Continuar?",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "Sua vez",
+      "theirTurn": "{side}",
+      "placing": "Colocação",
+      "moving": "Movimento"
+    },
+    "side": {
+      "black": "Pretas",
+      "white": "Brancas"
+    },
+    "sections": {
+      "rules": "Regras",
+      "gameRecord": "Registro da partida"
+    },
+    "rules": {
+      "base": [
+        "Grade 3×3: as peças entram nas casas. Pretas começam. Colocam por turno, no máximo três cada.",
+        "Com as seis peças no tabuleiro, escolha uma peça sua e coloque-a em qualquer casa vazia (não precisa ser adjacente).",
+        "Quem alinhar três na horizontal, vertical ou diagonal vence."
+      ]
+    },
+    "log": {
+      "empty": "Ainda não há lances",
+      "place": "{side} coloca em {coord}",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "O oponente saiu — partida encerrada",
+      "connectionLost": "Conexão perdida — partida encerrada",
+      "reconnecting": "Conexão perdida, reconectando…"
+    },
+    "inHand": "{count} na mão",
+    "selectHint": "Escolha uma de suas pedras e depois um ponto vazio adjacente"
+  }
+}

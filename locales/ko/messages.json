@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "메인게이머스 MGs",
+    "loading": "로딩 중…",
+    "error": "오류",
+    "success": "성공",
+    "cancel": "취소",
+    "confirm": "확인",
+    "like": "좋아요",
+    "save": "저장",
+    "edit": "편집",
+    "delete": "삭제",
+    "search": "검색",
+    "clear": "지우기",
+    "filter": "필터",
+    "sort": "정렬",
+    "more": "더보기",
+    "back": "뒤로",
+    "next": "다음",
+    "previous": "이전",
+    "submit": "제출",
+    "reset": "초기화",
+    "viewAll": "전체 보기",
+    "readMore": "더 읽기",
+    "all": "전체",
+    "excellent": "최고",
+    "veryGood": "매우 좋음",
+    "good": "좋음",
+    "average": "보통",
+    "sortBy": "정렬 기준",
+    "newest": "최신순",
+    "highestScore": "평점 높은순",
+    "mostLiked": "좋아요 많은순",
+    "mostHelpful": "도움된순",
+    "loadMore": "더 불러오기",
+    "reviews": "리뷰",
+    "category": "장르",
+    "platform": "플랫폼",
+    "timeRange": "기간",
+    "language": "언어",
+    "yes": "예",
+    "no": "아니요",
+    "retry": "다시 시도",
+    "reload": "새로고침",
+    "searching": "검색 중...",
+    "loadFailed": "불러오기에 실패했습니다",
+    "player": "플레이어",
+    "gridView": "그리드 보기",
+    "listView": "목록 보기",
+    "backToHome": "홈으로",
+    "backToTop": "맨 위로",
+    "none": "없음",
+    "rank": "순위",
+    "user": "사용자",
+    "level": "레벨",
+    "experience": "경험치",
+    "games": "게임",
+    "registered": "가입",
+    "pagination": {
+      "previous": "이전",
+      "next": "다음",
+      "pageOf": "{current} / {total}페이지",
+      "showing": "{total}건 중 {start}–{end} 표시",
+      "perPage": "페이지당:",
+      "first": "처음",
+      "last": "마지막",
+      "jumpTo": "이동:",
+      "pageNumber": "페이지",
+      "go": "이동"
+    },
+    "rating": {
+      "superFun": "아주 재미있음",
+      "fun": "재미있음",
+      "average": "보통",
+      "notFun": "재미없음",
+      "none": "리뷰 없음"
+    },
+    "ratingShort": {
+      "superFun": "최고",
+      "fun": "재미",
+      "average": "보통",
+      "notFun": "별로",
+      "none": "없음"
+    },
+    "options": "옵션",
+    "close": "닫기",
+    "playtime": {
+      "minutesOnly": "{minutes}분",
+      "hoursOnly": "{hours}시간",
+      "hoursAndMinutes": "{hours}시간 {minutes}분"
+    },
+    "toast": {
+      "networkErrorTitle": "네트워크 연결 실패",
+      "networkErrorMessage": "연결을 확인한 뒤 다시 시도하세요",
+      "permissionErrorTitle": "권한이 부족합니다",
+      "permissionErrorDefaultMessage": "이 작업을 수행할 권한이 없습니다",
+      "validationErrorTitle": "입력값 검증 실패",
+      "operationSuccess": "{operation}에 성공했습니다",
+      "operationError": "{operation}에 실패했습니다"
+    },
+    "evaluates": "평가",
+    "views": "조회",
+    "favorites": "관심",
+    "unknownDeveloper": "개발사 미상",
+    "errors": {
+      "tooFrequent": "요청이 너무 잦습니다. 잠시 후 다시 시도하세요.",
+      "timeout": "요청 시간이 초과되었습니다. 잠시 후 다시 시도하세요.",
+      "network": "네트워크 오류입니다. 잠시 후 다시 시도하세요."
+    },
+    "draftRestored": "게시되지 않은 마지막 초안을 복원했습니다"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "미니게임 - MainGamers MGs",
+      "listDescription": "브라우저에서 MGs 미니게임을 바로 플레이하세요."
+    },
+    "nav": {
+      "breadcrumb": "미니게임",
+      "backToList": "모든 미니게임"
+    },
+    "list": {
+      "empty": "아직 게임이 없습니다. 잠시 후 다시 확인해 주세요.",
+      "playNow": "지금 플레이",
+      "playCount": "{count}회 플레이",
+      "modeSingle": "싱글 플레이",
+      "modeMultiplayer": "멀티플레이",
+      "modeBoth": "싱글/멀티"
+    },
+    "detail": {
+      "commentsTitle": "댓글과 피드백",
+      "commentsHint": "팁, 후기, 제안을 남겨 주세요. 댓글당 최대 300자.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "댓글을 입력하세요…",
+      "submitComment": "댓글 등록",
+      "loginToComment": "댓글을 남기려면 로그인하세요",
+      "noComments": "아직 댓글이 없습니다. 첫 댓글을 남겨 보세요!",
+      "reply": "답글",
+      "submitReply": "답글 등록",
+      "replyPlaceholder": "답글을 입력하세요…"
+    },
+    "multiplayer": {
+      "online": "온라인",
+      "exitOnline": "온라인 세션 나가기",
+      "roomId": "방 ID"
+    },
+    "lobby": {
+      "title": "온라인 매치",
+      "subtitle": "{current} / {max}명 참가",
+      "defaultPlayerName": "플레이어",
+      "createRoom": "방 만들기",
+      "createHint": "방을 만들고 친구를 초대하세요 (최대 {max}명).",
+      "joinRoom": "방 참가",
+      "orJoin": "또는",
+      "roomIdPlaceholder": "방 ID 입력",
+      "copyLink": "링크 복사",
+      "copyRoomId": "방 ID 복사",
+      "linkCopied": "복사됨",
+      "roomIdCopied": "복사됨",
+      "shareKeepAliveHint": "공유를 위해 앱을 전환해도 됩니다. 대기실은 약 10분간 유지됩니다.",
+      "reconnecting": "연결이 끊겼습니다. 다시 연결 중…",
+      "connecting": "방이 만들어졌습니다. 입장 중…",
+      "playerOffline": "자리 비움",
+      "emptySlot": "대기 중…",
+      "you": "나",
+      "startGame": "게임 시작",
+      "hostCanStart": "모두 준비되었습니다. 시작할 수 있습니다.",
+      "waitHostStart": "방장이 시작하기를 기다리는 중…",
+      "needMorePlayers": "플레이어 대기 ({current} / {max})",
+      "leaveRoom": "방 나가기",
+      "errors": {
+        "createFailed": "방을 만들지 못했습니다",
+        "joinFailed": "방에 참가하지 못했습니다",
+        "roomNotFound": "방을 찾을 수 없습니다",
+        "roomFull": "방이 가득 찼습니다",
+        "copyFailed": "복사하지 못했습니다"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "전체 화면으로 플레이",
+      "exitFullscreen": "전체 화면 종료",
+      "fullscreenLabel": "게임 전체 화면"
+    },
+    "errors": {
+      "loadFailed": "게임을 불러오지 못했습니다",
+      "gameNotFound": "게임을 찾을 수 없습니다",
+      "commentFailed": "댓글을 등록하지 못했습니다"
+    },
+    "hud": {
+      "score": "점수",
+      "best": "최고",
+      "length": "길이",
+      "time": "시간",
+      "mines": "지뢰",
+      "lines": "제거"
+    },
+    "player": {
+      "you": "나",
+      "toMove": "차례"
+    },
+    "result": {
+      "win": "승리!",
+      "lose": "패배"
+    },
+    "undo": {
+      "label": "무르기",
+      "title": "방금 둔 수를 무릅니다",
+      "unavailable": "내가 둔 뒤 상대가 두기 전에만 무를 수 있습니다",
+      "revealBlocked": "이 수로 뒤집힌 말이 공개되어 무를 수 없습니다",
+      "selfNotice": "한 수를 물렀습니다",
+      "opponentNotice": "상대가 한 수를 물렀습니다",
+      "rejected": "상대가 이미 두어서 무르기가 적용되지 않았습니다"
+    },
+    "firstMove": {
+      "label": "선공",
+      "random": "무작위",
+      "self": "내가 선공",
+      "opponent": "상대 선공",
+      "hint": {
+        "random": "게임 시작 시 무작위로 선공을 정합니다",
+        "self": "내가 선공입니다 ({side})",
+        "opponent": "상대가 선공입니다 ({side})",
+        "swapped": "지난 판과 선후공을 바꿨습니다"
+      }
+    },
+    "leaderboard": {
+      "title": "순위표",
+      "metricScore": "최고 점수",
+      "metricTime": "최단 클리어",
+      "metricPlays": "플레이 횟수",
+      "empty": "아직 기록이 없습니다.",
+      "loading": "순위표를 불러오는 중…",
+      "loadFailed": "순위표를 불러오지 못했습니다.",
+      "you": "나",
+      "notListed": "기록은 저장되었지만 공개 순위에 표시되지 않습니다.",
+      "noRecord": "한 판을 끝내면 여기에 표시됩니다.",
+      "guestHint": "로그인하면 기록이 저장됩니다.",
+      "myRank": "내 순위",
+      "timeValue": "{seconds}초",
+      "playValue": "{count}회",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "게임 나가기",
+      "exitConfirmTitle": "게임을 나갈까요?",
+      "exitConfirmMessage": "대국이 아직 진행 중입니다. 나가면 방에서 나가고, 상대는 이 대국을 이어갈 수 없습니다.",
+      "info": "놀이 방법",
+      "record": "기보",
+      "collapseRail": "접기",
+      "expandRail": "순위표 열기"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "삼목(Three Men's Morris) 온라인 - MainGamers MGs",
+      "description": "3×3 칸 삼목 온라인 2인 대국. 각자 돌 3개를 놓고, 배치가 끝나면 아무 빈 칸으로 옮겨 먼저 삼연을 만들면 승리합니다."
+    },
+    "subtitle": "클래식 보드 · 삼목",
+    "heading": "3×3 칸, 각자 세 돌 — 배치 후 아무 빈 칸으로 이동, 먼저 삼연이면 승리",
+    "yourSide": "당신은 {side}입니다",
+    "hostRematchHint": "재대국은 호스트만 시작할 수 있습니다",
+    "boardAriaLabel": "삼목판",
+    "winner": "{side} 승리",
+    "winnerNoMoves": "{side} 승리 (상대가 둘 곳이 없음)",
+    "gameOver": "게임 종료",
+    "playAgain": "다시 하기",
+    "surrender": "기권",
+    "surrenderConfirmTitle": "기권 확인",
+    "surrenderConfirmMessage": "기권하면 상대가 승리합니다. 계속할까요?",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "당신 차례",
+      "theirTurn": "{side}",
+      "placing": "배치",
+      "moving": "이동"
+    },
+    "side": {
+      "black": "흑",
+      "white": "백"
+    },
+    "sections": {
+      "rules": "규칙",
+      "gameRecord": "기보"
+    },
+    "rules": {
+      "base": [
+        "3×3 칸에 돌을 둡니다. 흑이 선공이며 번갈아 배치하고, 각자 최대 3개입니다.",
+        "여섯 돌을 다 놓으면 이동: 자기 돌을 골라 아무 빈 칸에 둡니다(인접하지 않아도 됩니다).",
+        "가로·세로·대각선으로 세 돌을 먼저 이으면 승리합니다."
+      ]
+    },
+    "log": {
+      "empty": "아직 수가 없습니다",
+      "place": "{side} {coord}에 둠",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "상대가 나갔습니다 — 대국이 종료되었습니다",
+      "connectionLost": "연결이 끊겼습니다 — 대국이 종료되었습니다",
+      "reconnecting": "연결이 끊겼습니다. 재연결 중…"
+    },
+    "inHand": "남은 돌 {count}개",
+    "selectHint": "내 돌을 고른 뒤 인접한 빈 칸을 누르세요"
+  }
+}

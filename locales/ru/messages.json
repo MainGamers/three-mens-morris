@@ -1,0 +1,304 @@
+{
+  "common": {
+    "appName": "Main Gamers",
+    "loading": "Загрузка…",
+    "error": "Ошибка",
+    "success": "Успешно",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "like": "Нравится",
+    "save": "Сохранить",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "search": "Поиск",
+    "clear": "Очистить",
+    "filter": "Фильтр",
+    "sort": "Сортировка",
+    "more": "Ещё",
+    "back": "Назад",
+    "next": "Далее",
+    "previous": "Назад",
+    "submit": "Отправить",
+    "reset": "Сбросить",
+    "viewAll": "Смотреть все",
+    "readMore": "Читать далее",
+    "all": "Все",
+    "excellent": "Отлично",
+    "veryGood": "Очень хорошо",
+    "good": "Хорошо",
+    "average": "Средне",
+    "sortBy": "Сортировать по",
+    "newest": "Новые",
+    "highestScore": "Высший рейтинг",
+    "mostLiked": "Больше всего лайков",
+    "mostHelpful": "Самые полезные",
+    "loadMore": "Загрузить ещё",
+    "reviews": "Обзоры",
+    "category": "Категория",
+    "platform": "Платформа",
+    "timeRange": "Период",
+    "language": "Язык",
+    "yes": "Да",
+    "no": "Нет",
+    "retry": "Повторить",
+    "reload": "Обновить",
+    "searching": "Поиск...",
+    "loadFailed": "Не удалось загрузить",
+    "player": "Игрок",
+    "gridView": "Сетка",
+    "listView": "Список",
+    "backToHome": "На главную",
+    "backToTop": "Наверх",
+    "none": "Нет",
+    "rank": "Место",
+    "user": "Пользователь",
+    "level": "Уровень",
+    "experience": "Опыт",
+    "games": "Игры",
+    "registered": "Регистрация",
+    "pagination": {
+      "previous": "Назад",
+      "next": "Далее",
+      "pageOf": "Страница {current} из {total}",
+      "showing": "Показаны {start}–{end} из {total}",
+      "perPage": "На странице:",
+      "first": "Первая",
+      "last": "Последняя",
+      "jumpTo": "Перейти:",
+      "pageNumber": "Страница",
+      "go": "OK"
+    },
+    "rating": {
+      "superFun": "Очень весело",
+      "fun": "Весело",
+      "average": "Средне",
+      "notFun": "Не весело",
+      "none": "Нет оценок"
+    },
+    "ratingShort": {
+      "superFun": "Супер",
+      "fun": "Весело",
+      "average": "Средне",
+      "notFun": "Так себе",
+      "none": "Н/Д"
+    },
+    "options": "Параметры",
+    "close": "Закрыть",
+    "playtime": {
+      "minutesOnly": "{minutes} мин",
+      "hoursOnly": "{hours} ч",
+      "hoursAndMinutes": "{hours} ч {minutes} мин"
+    },
+    "toast": {
+      "networkErrorTitle": "Нет соединения с сетью",
+      "networkErrorMessage": "Проверьте подключение и попробуйте снова",
+      "permissionErrorTitle": "Недостаточно прав",
+      "permissionErrorDefaultMessage": "У вас нет прав для этого действия",
+      "validationErrorTitle": "Ошибка проверки",
+      "operationSuccess": "{operation} выполнено успешно",
+      "operationError": "Не удалось выполнить: {operation}"
+    },
+    "evaluates": "обзоров",
+    "views": "просмотров",
+    "favorites": "подписок",
+    "unknownDeveloper": "Разработчик неизвестен",
+    "errors": {
+      "tooFrequent": "Слишком часто, попробуйте позже.",
+      "timeout": "Время ожидания истекло, попробуйте позже.",
+      "network": "Ошибка сети, попробуйте позже."
+    },
+    "draftRestored": "Восстановлен последний неопубликованный черновик"
+  },
+  "playGames": {
+    "seo": {
+      "listTitle": "Мини-игры — MainGamers MGs",
+      "listDescription": "Играйте в мини-игры прямо в браузере на MGs."
+    },
+    "nav": {
+      "breadcrumb": "Мини-игры",
+      "backToList": "Все мини-игры"
+    },
+    "list": {
+      "empty": "Пока нет доступных игр. Загляните позже.",
+      "playNow": "Играть",
+      "playCount": "{count} партий",
+      "modeSingle": "Одиночная игра",
+      "modeMultiplayer": "Мультиплеер",
+      "modeBoth": "Одиночная или сеть"
+    },
+    "detail": {
+      "commentsTitle": "Комментарии и отзывы",
+      "commentsHint": "Делитесь советами, оценками и предложениями. Максимум 300 символов на комментарий.",
+      "commentCounter": "{current} / {max}",
+      "commentPlaceholder": "Напишите комментарий…",
+      "submitComment": "Отправить комментарий",
+      "loginToComment": "Войдите, чтобы оставить комментарий",
+      "noComments": "Пока нет комментариев. Станьте первым!",
+      "reply": "Ответить",
+      "submitReply": "Отправить ответ",
+      "replyPlaceholder": "Напишите ответ…"
+    },
+    "multiplayer": {
+      "online": "Онлайн",
+      "exitOnline": "Покинуть онлайн-сессию",
+      "roomId": "ID комнаты"
+    },
+    "lobby": {
+      "title": "Онлайн-матч",
+      "subtitle": "{current} / {max} игроков",
+      "defaultPlayerName": "Игрок",
+      "createRoom": "Создать комнату",
+      "createHint": "Создайте комнату и пригласите друзей (до {max} игроков).",
+      "joinRoom": "Войти в комнату",
+      "orJoin": "или",
+      "roomIdPlaceholder": "Введите ID комнаты",
+      "copyLink": "Копировать ссылку",
+      "copyRoomId": "Копировать ID комнаты",
+      "linkCopied": "Скопировано",
+      "roomIdCopied": "Скопировано",
+      "shareKeepAliveHint": "Можно переключиться в другое приложение, чтобы поделиться ссылкой — комната ожидания остаётся открытой около 10 минут.",
+      "reconnecting": "Связь потеряна, переподключение…",
+      "connecting": "Комната создана, входим…",
+      "playerOffline": "отошёл",
+      "emptySlot": "Ожидание…",
+      "you": "вы",
+      "startGame": "Начать игру",
+      "hostCanStart": "Все игроки готовы. Можно начинать.",
+      "waitHostStart": "Ожидание старта от хоста…",
+      "needMorePlayers": "Ожидание игроков ({current} / {max})",
+      "leaveRoom": "Покинуть комнату",
+      "errors": {
+        "createFailed": "Не удалось создать комнату",
+        "joinFailed": "Не удалось войти в комнату",
+        "roomNotFound": "Комната не найдена",
+        "roomFull": "Комната заполнена",
+        "copyFailed": "Не удалось скопировать"
+      }
+    },
+    "mode": {
+      "enterFullscreen": "Во весь экран",
+      "exitFullscreen": "Выйти из полноэкранного режима",
+      "fullscreenLabel": "Игра на весь экран"
+    },
+    "errors": {
+      "loadFailed": "Не удалось загрузить игры",
+      "gameNotFound": "Игра не найдена",
+      "commentFailed": "Не удалось отправить комментарий"
+    },
+    "hud": {
+      "score": "Счёт",
+      "best": "Рекорд",
+      "length": "Длина",
+      "time": "Время",
+      "mines": "Мины",
+      "lines": "Очищено"
+    },
+    "player": {
+      "you": "Вы",
+      "toMove": "Ходит"
+    },
+    "result": {
+      "win": "Вы победили!",
+      "lose": "Вы проиграли"
+    },
+    "undo": {
+      "label": "Отменить ход",
+      "title": "Отменить ваш последний ход",
+      "unavailable": "Отменить ход можно после своего хода, пока соперник не сходил",
+      "revealBlocked": "Этот ход открыл скрытую фигуру, его нельзя отменить",
+      "selfNotice": "Вы отменили ход",
+      "opponentNotice": "Соперник отменил ход",
+      "rejected": "Соперник уже сходил, отмена не сработала"
+    },
+    "firstMove": {
+      "label": "Первый ход",
+      "random": "Случайно",
+      "self": "Я первым",
+      "opponent": "Соперник первым",
+      "hint": {
+        "random": "Кто ходит первым, решится случайно в начале партии",
+        "self": "Вы ходите первым ({side})",
+        "opponent": "Соперник ходит первым ({side})",
+        "swapped": "Очерёдность поменяна после прошлой партии"
+      }
+    },
+    "leaderboard": {
+      "title": "Таблица лидеров",
+      "metricScore": "Лучший счёт",
+      "metricTime": "Быстрее всех",
+      "metricPlays": "Партии",
+      "empty": "Пока никого нет.",
+      "loading": "Загрузка таблицы…",
+      "loadFailed": "Не удалось загрузить таблицу.",
+      "you": "Вы",
+      "notListed": "Результат сохранён, но в открытый рейтинг он не попадает.",
+      "noRecord": "Результат появится здесь после партии.",
+      "guestHint": "Войдите, чтобы сохранять результаты.",
+      "myRank": "Моё место",
+      "timeValue": "{seconds} с",
+      "playValue": "{count}",
+      "scoreValue": "{score}"
+    },
+    "stage": {
+      "exit": "Выйти из игры",
+      "exitConfirmTitle": "Выйти из игры?",
+      "exitConfirmMessage": "Партия ещё идёт. При выходе вы покинете комнату, и соперник не сможет её продолжить.",
+      "info": "Правила",
+      "record": "Партия",
+      "collapseRail": "Свернуть",
+      "expandRail": "Открыть рейтинг"
+    }
+  },
+  "threeMensMorris": {
+    "seo": {
+      "title": "Три в ряд (Three Men's Morris) онлайн - MainGamers MGs",
+      "description": "Классические три камня на поле 3×3. Сначала расстановка, затем ход на любую пустую клетку; кто первый выстроил тройку, тот побеждает."
+    },
+    "subtitle": "Классическая доска · Three Men's Morris",
+    "heading": "Клетки 3×3, по три камня — расставь, потом переставь на любую пустую клетку",
+    "yourSide": "Вы играете за {side}",
+    "hostRematchHint": "Новую партию может начать только хозяин комнаты",
+    "boardAriaLabel": "Доска Three Men's Morris",
+    "winner": "{side} побеждает",
+    "winnerNoMoves": "{side} побеждает (у соперника нет хода)",
+    "gameOver": "Партия окончена",
+    "playAgain": "Ещё партию",
+    "surrender": "Сдаться",
+    "surrenderConfirmTitle": "Подтвердить сдачу",
+    "surrenderConfirmMessage": "Если сдаться, победит соперник. Продолжить?",
+    "coord": "{col}{row}",
+    "status": {
+      "myTurn": "Ваш ход",
+      "theirTurn": "{side}",
+      "placing": "Расстановка",
+      "moving": "Ход камнем"
+    },
+    "side": {
+      "black": "Чёрные",
+      "white": "Белые"
+    },
+    "sections": {
+      "rules": "Правила",
+      "gameRecord": "Запись партии"
+    },
+    "rules": {
+      "base": [
+        "Игра на поле 3×3: камни ставятся в клетки. Чёрные ходят первыми. По очереди ставят, не больше трёх у каждого.",
+        "Когда все шесть камней на доске, выберите свой камень и поставьте его на любую пустую клетку (соседство не требуется).",
+        "Кто первым выстроит три камня по горизонтали, вертикали или диагонали, побеждает."
+      ]
+    },
+    "log": {
+      "empty": "Ходов пока нет",
+      "place": "{side} ставит на {coord}",
+      "move": "{side} {from} → {coord}"
+    },
+    "multiplayer": {
+      "opponentLeft": "Соперник вышел — партия окончена",
+      "connectionLost": "Связь потеряна — партия окончена",
+      "reconnecting": "Связь потеряна, переподключение…"
+    },
+    "inHand": "В руке: {count}",
+    "selectHint": "Выберите свой камень, затем соседнюю пустую точку"
+  }
+}

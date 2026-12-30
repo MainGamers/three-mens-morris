@@ -1,0 +1,540 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/**
+ * 站内小游戏共用 UI（Tailwind @apply 单点定义，避免各页面重复 scoped CSS）
+ */
+@layer components {
+  .pg-chip {
+    @apply inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-[rgb(var(--mgs-border))] bg-[rgb(var(--mgs-bg-elevated))] px-2 py-0.5 text-sm leading-5 text-[rgb(var(--mgs-text-secondary))];
+  }
+
+  /* 标题下状态条：单行固定高度。文案变长时横向滚动，不把棋盘顶下去。 */
+  .pg-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .pg-status:has(.pg-chip),
+  .pg-status:has(.pg-status__aside > *) {
+    min-height: 1.75rem;
+  }
+
+  .pg-status__track {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.375rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .pg-status__track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pg-status__aside {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .pg-chip--accent {
+    @apply border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-amber-100;
+  }
+
+  .pg-chip--muted {
+    @apply border-[rgb(var(--mgs-border))] bg-[rgb(var(--mgs-bg-sunken))] text-[rgb(var(--mgs-text-muted))];
+  }
+
+  .pg-chip--black {
+    @apply border-[rgb(var(--mgs-border-strong))] bg-[rgb(var(--mgs-bg-sunken))] text-[rgb(var(--mgs-text-primary))];
+  }
+
+  .pg-chip--white {
+    @apply border-[rgb(var(--mgs-border))] bg-[rgb(var(--mgs-bg-elevated))] text-[rgb(var(--mgs-text-secondary))];
+  }
+
+  .pg-rules-list,
+  .pg-tips-list {
+    @apply grid gap-2 pl-[1.1rem] text-sm leading-relaxed text-[rgb(var(--mgs-text-secondary))];
+  }
+
+  .pg-surrender-btn {
+    @apply min-w-[7.5rem] rounded-lg border border-red-300 bg-red-50 px-4 py-2 text-sm font-semibold text-red-700 transition hover:border-red-400 hover:bg-red-100 dark:border-red-500/45 dark:bg-red-950/35 dark:text-red-200 dark:hover:bg-red-950/50;
+  }
+
+  .pg-end-overlay {
+    @apply absolute inset-3 z-20 grid place-items-center rounded-md bg-slate-900/55 backdrop-blur-[3px] dark:bg-slate-950/65;
+    animation: pg-fade-in 260ms ease-out both;
+  }
+
+  .pg-end-card {
+    @apply grid w-[min(94%,22rem)] gap-3 rounded-2xl border border-white/40 bg-white/80 p-5 text-center shadow-2xl backdrop-blur-md dark:border-slate-400/25 dark:bg-slate-900/80;
+    animation: pg-card-in 440ms cubic-bezier(0.2, 1.25, 0.4, 1) 80ms both;
+  }
+
+  .pg-end-stats {
+    @apply grid grid-cols-3 gap-2;
+  }
+
+  .pg-end-stat {
+    @apply grid gap-0.5 rounded-lg border border-stone-200/80 bg-white/70 px-2 py-1.5 dark:border-slate-600/60 dark:bg-slate-800/70;
+  }
+
+  .pg-end-stat__label {
+    @apply text-[0.68rem] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400;
+  }
+
+  .pg-end-stat__value {
+    @apply text-lg font-black tabular-nums leading-tight text-slate-900 dark:text-white;
+  }
+
+  .pg-record-badge {
+    @apply mx-auto inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 px-3 py-1 text-xs font-black text-white shadow-md;
+    animation: pg-record-pop 620ms cubic-bezier(0.34, 1.56, 0.64, 1) 360ms both;
+  }
+
+  .pg-tool-btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-[rgb(var(--mgs-border))] bg-[rgb(var(--mgs-bg-elevated))] px-3 py-2 text-sm font-semibold text-[rgb(var(--mgs-text-secondary))] transition hover:border-amber-300 active:scale-[0.97] disabled:cursor-default disabled:opacity-50 disabled:hover:border-[rgb(var(--mgs-border))];
+  }
+
+  .pg-tool-btn[aria-pressed="true"] {
+    @apply border-amber-400 bg-amber-50 text-amber-900 dark:border-amber-400/50 dark:bg-amber-500/15 dark:text-amber-100;
+  }
+
+  .pg-toolbar {
+    @apply flex flex-wrap items-center justify-center gap-2;
+  }
+
+  /* 棋子：五子棋共用；尺寸由外层决定 */
+  .pg-stone {
+    position: relative;
+    display: block;
+    border-radius: 50%;
+  }
+
+  .pg-stone--black {
+    background: radial-gradient(circle at 34% 28%, #7a7a7a 0%, #333 18%, #111 52%, #000 100%);
+    box-shadow:
+      inset -2px -3px 5px rgb(0 0 0 / 0.55),
+      inset 1px 1px 2px rgb(255 255 255 / 0.12),
+      0 2px 3px rgb(20 10 0 / 0.45),
+      0 4px 8px -2px rgb(20 10 0 / 0.35);
+  }
+
+  .pg-stone--white {
+    background: radial-gradient(circle at 34% 28%, #fff 0%, #f7f6f1 30%, #dedbd1 72%, #bdb9ac 100%);
+    box-shadow:
+      inset -2px -3px 5px rgb(120 110 90 / 0.35),
+      inset 1px 1px 2px rgb(255 255 255 / 0.9),
+      0 2px 3px rgb(20 10 0 / 0.35),
+      0 4px 8px -2px rgb(20 10 0 / 0.3);
+  }
+
+  .pg-end-secondary {
+    @apply rounded-md border border-stone-300/80 bg-white/70 px-3 py-1.5 text-xs font-semibold text-slate-600 transition hover:border-amber-300 dark:border-slate-500 dark:bg-slate-900/70 dark:text-slate-300;
+  }
+
+  .pg-mode-picker {
+    @apply grid gap-1.5 text-left;
+  }
+
+  .pg-mode-picker__label {
+    @apply text-xs font-semibold text-slate-600 dark:text-slate-300;
+  }
+
+  .pg-mode-picker__chips {
+    @apply flex flex-wrap gap-1.5;
+  }
+
+  .pg-mode-picker__chip {
+    @apply rounded-md border border-stone-300 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 transition hover:border-amber-300 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-200;
+  }
+
+  .pg-mode-picker__chip.is-active {
+    @apply border-amber-400 bg-amber-50 text-amber-900 hover:border-amber-400 dark:border-amber-400/50 dark:bg-amber-500/15 dark:text-amber-100;
+  }
+
+  .pg-mode-picker__chip:disabled {
+    @apply cursor-default opacity-80;
+  }
+
+  .pg-mode-picker__chip:disabled:not(.is-active) {
+    @apply opacity-60;
+  }
+
+  .pg-mode-picker__hint {
+    @apply text-xs leading-5 text-slate-500 dark:text-slate-400;
+  }
+
+  .pg-end-title {
+    @apply text-2xl font-black leading-tight;
+  }
+
+  .pg-end-subtitle {
+    @apply text-[0.95rem] font-semibold text-[rgb(var(--mgs-text-secondary))];
+  }
+
+  .pg-end-replay,
+  .pg-start-btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-950 px-5 py-2.5 text-[0.95rem] font-bold text-white shadow-lg shadow-slate-900/20 transition hover:bg-slate-800 active:scale-[0.97] dark:bg-amber-400 dark:text-slate-950 dark:shadow-amber-500/20 dark:hover:bg-amber-300;
+  }
+
+  .pg-board-shell {
+    @apply relative max-w-full overflow-hidden rounded-lg p-3;
+  }
+
+  .pg-game-record {
+    @apply grid max-h-[22rem] list-none gap-2 overflow-auto p-0;
+  }
+
+  .pg-game-record__item {
+    @apply flex items-start gap-2 rounded-md bg-[rgb(var(--mgs-bg-sunken))] px-2 py-1.5;
+  }
+
+  .pg-game-record__stone {
+    @apply mt-0.5 h-3 w-3 shrink-0 rounded-full;
+  }
+
+  .pg-game-record__stone--black {
+    @apply bg-neutral-900;
+  }
+
+  .pg-game-record__stone--white {
+    @apply border border-stone-400/35 bg-stone-100;
+  }
+
+  .pg-game-record__text {
+    @apply m-0 text-base leading-snug text-[rgb(var(--mgs-text-secondary))];
+  }
+
+  .pg-info-block + .pg-info-block {
+    margin-top: 1rem;
+  }
+
+  .pg-info-title {
+    margin: 0 0 0.4rem;
+    color: rgb(var(--mgs-text-primary));
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .pg-info-text {
+    margin: 0;
+    color: rgb(var(--mgs-text-secondary));
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+}
+
+@keyframes pg-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pg-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.92);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pg-record-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-8deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pg-end-overlay,
+  .pg-end-card,
+  .pg-record-badge {
+    animation: none;
+  }
+}
+
+/**
+ * 常态主列不再强行 min-height。
+ * 各游戏的「游戏区域」高度由各自棋盘壳自行控制。
+ * 对局区内文字不可拖选（棋子字、坐标、状态、HUD、工具条）；房间号输入框仍可选。
+ */
+.play-game-stage {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.play-game-stage :is(input, textarea, [contenteditable="true"]) {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+/* —— 游戏区右下角：浏览器内全屏开关 —— */
+.play-game-fs-btn {
+  position: absolute;
+  right: 0.65rem;
+  bottom: 0.65rem;
+  z-index: 40;
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(var(--mgs-border));
+  background: rgb(var(--mgs-bg-elevated) / 0.92);
+  color: rgb(var(--mgs-text-primary));
+  box-shadow: 0 8px 24px rgb(15 23 42 / 0.16);
+  backdrop-filter: blur(10px);
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease;
+}
+
+.play-game-fs-btn:hover {
+  border-color: #fcd34d;
+  transform: translateY(-1px);
+}
+
+.play-game-fs-btn--in-mode {
+  position: fixed !important;
+  right: calc(0.5rem + env(safe-area-inset-right, 0px));
+  bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+  z-index: 10050 !important;
+}
+
+/**
+ * 浏览器视口全屏层（非显示器 Fullscreen API）
+ * - 层本身必须贴满视口、盖住站点顶栏/底栏
+ * - 棋盘保持固有比例（正方形等），在剩余区域里尽量放大并居中，禁止被 flex 拉扁
+ */
+.play-game-mode {
+  --pg-fs-chrome: 9.75rem; /* 顶栏 + 状态 + 内边距约值（无额外底部托盘的游戏） */
+  --pg-fs-single: min(calc(100vw - 1rem), calc(100dvh - var(--pg-fs-chrome)));
+  --pg-fs-online: min(calc(100vw - 1rem), calc(100vh - 15rem));
+
+  /* 只靠 inset 贴满视口，避免 100vw/100dvh 在部分环境下算矮/算窄 */
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  z-index: 10000 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100vw;
+  height: 100vh;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: rgb(var(--mgs-bg-base)) !important;
+  color: rgb(var(--mgs-text-primary));
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px) !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  transform: none !important;
+  inset: 0 !important;
+}
+
+.play-game-mode__bar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 1px solid rgb(var(--mgs-border));
+  padding: 0.45rem 0.75rem;
+  background: rgb(var(--mgs-bg-elevated) / 0.96);
+  backdrop-filter: blur(12px);
+}
+
+.play-game-mode__title {
+  margin: 0;
+  min-width: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: rgb(var(--mgs-text-primary));
+}
+
+.play-game-mode__icon-btn {
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(var(--mgs-border));
+  background: rgb(var(--mgs-bg-sunken));
+  color: rgb(var(--mgs-text-primary));
+}
+
+.play-game-mode__body {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: stretch;
+  width: 100%;
+  padding: 0.35rem 0.5rem 3.25rem;
+  box-sizing: border-box;
+}
+
+.play-game-mode__stage {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  overflow: hidden;
+}
+
+/*
+ * 各游戏的棋盘都是「宽度决定高度」的正方形（aspect-ratio: 1），
+ * 全屏时只限制外层宽度，扣掉玩家面板 / HUD / 托盘等纵向占用，保证整块放得下。
+ */
+
+/* 五子棋 / 三子棋：上下各一块玩家面板 */
+.play-game-mode .gk-table,
+.play-game-mode .mm-table {
+  flex: none !important;
+  width: min(calc(100vw - 1rem), calc(100dvh - var(--pg-fs-chrome) - 8rem)) !important;
+  max-width: none !important;
+}
+
+.play-game-mode .mm-table {
+  max-width: 560px !important;
+}
+
+/* 贪食蛇：上方 HUD，窄屏下方还有方向键 */
+.play-game-mode .sn-board {
+  flex: none !important;
+  width: min(calc(100vw - 1rem), calc(100dvh - var(--pg-fs-chrome) - 4rem)) !important;
+  max-width: none !important;
+}
+
+@media (max-width: 1023px) {
+  .play-game-mode .sn-board {
+    width: min(calc(100vw - 1rem), calc(100dvh - var(--pg-fs-chrome) - 11rem)) !important;
+  }
+}
+
+/* 方块消除：上方 HUD + 下方待放托盘 */
+.play-game-mode .bb-play-area {
+  flex: none !important;
+  width: min(calc(100vw - 1rem), calc(100dvh - var(--pg-fs-chrome) - 4rem - var(--bb-tray-slot))) !important;
+  max-width: none !important;
+}
+
+/* 扫雷：格子尺寸同时受可用高度约束，放不下时盘面内滚动 */
+.play-game-mode .ms-wrap {
+  --ms-avail-h: calc(100dvh - var(--pg-fs-chrome) - 7.5rem);
+}
+
+.play-game-mode .sn-controls,
+.play-game-mode .bb-tray,
+.play-game-mode .pg-surrender-btn {
+  flex-shrink: 0;
+}
+
+/* 全屏激活时锁滚动，并隐藏站点壳层（双保险，避免底栏透出） */
+html.play-game-mode-active,
+html.play-game-mode-active body {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+/* 桌面：棋盘在左，规则在棋盘下，排行榜占右列。窄屏：棋盘、榜、规则。 */
+.play-game-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-areas:
+    "stage"
+    "board"
+    "extra";
+}
+
+.play-game-grid__stage {
+  grid-area: stage;
+  min-width: 0;
+}
+
+.play-game-grid__board {
+  grid-area: board;
+  align-self: start;
+}
+
+.play-game-grid__extra {
+  grid-area: extra;
+  min-width: 0;
+}
+
+@media (min-width: 1024px) {
+  .play-game-grid {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    column-gap: 1rem;
+    row-gap: 1rem;
+    align-items: start;
+    grid-template-areas:
+      "stage board"
+      "extra board";
+  }
+
+  .play-game-grid__board {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+.play-game-shell > section.mgs-panel {
+  overflow: visible;
+}
+
+html.play-game-mode-active .mgs-app-bottom-nav,
+html.play-game-mode-active header.fixed,
+html.play-game-mode-active .mgs-app-header-surface,
+html.play-game-mode-active footer.fixed {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+html,body,#game{height:100%;margin:0;background:#10141a;color:white}
+dialog{padding:2rem;max-width:90%;border-radius:1rem}dialog button{display:block;padding:1rem}
+details{position:absolute;top:0;right:0;background:#14191e;color:white;z-index:50;max-height:90%;overflow:auto}

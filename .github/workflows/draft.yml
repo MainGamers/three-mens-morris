@@ -1,0 +1,23 @@
+name: 构建游戏草稿
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    environment: draft
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts
+      - run: npm run build
+        env:
+          VITE_GAME_HOSTS: ${{ vars.VITE_GAME_HOSTS }}
+          GAME_LIMIT_MIB: ${{ vars.GAME_LIMIT_MIB }}
+      - run: node sdk/draft.mjs
+        env:
+          GAME_ADMIN_ORIGIN: ${{ vars.GAME_ADMIN_ORIGIN }}
+          GAME_ID: ${{ vars.GAME_ID }}
+          GAME_UPLOAD_TOKEN: ${{ secrets.GAME_UPLOAD_TOKEN }}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "slug": "three-mens-morris",
+  "version": "1.0.0",
+  "sdkVersion": "1.0.0",
+  "protocolVersion": 1,
+  "entry": "index.html",
+  "orientation": "any",
+  "defaultLocale": "zh",
+  "i18n": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "pl",
+    "pt-BR",
+    "ru",
+    "zh",
+    "zh-TW"
+  ],
+  "capabilities": {
+    "required": ["multiplayer"],
+    "optional": [
+      "leaderboard"
+    ]
+  },
+  "browserFeatures": [
+    "fullscreen"
+  ]
+}
